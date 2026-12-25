@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Bryce
 
-<!--
-**brycepopl/brycepopl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+VP Marketing at [Popl](https://popl.co).
 
-Here are some ideas to get you started:
+I'm not a software engineer, I'm a marketer who builds GTM systems, RevOps automations, and AI agent workflows to run demand gen, attribution, and team operations faster.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm working on**
+- Running an internal fleet of GTM and RevOps AI agents
+- Building internal marketing and sales analytics tools
+- Cleaning up CRM, attribution, and funnel data so marketing actually ties to revenue
+
+Find me on [LinkedIn](https://www.linkedin.com/in/brycealsten/) or at [popl.co](https://popl.co).
+
+
+
+
+
+
+
+
